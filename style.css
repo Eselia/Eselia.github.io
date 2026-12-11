@@ -44,6 +44,10 @@ header p {
     background-color: transparent;
     text-align: right;
     padding: 10px 15px;
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 1000;
 }
 
 .menu-container {
