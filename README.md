@@ -1,2 +1,2 @@
 # Reflective-Journal
-Girhub website trial
+Github website trial
