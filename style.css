@@ -1,43 +1,63 @@
 body {
-    font-family: Arial, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
     margin: 0;
     padding: 0;
-    background-color: #F6F7F2;
-    color: #333D35;
-    line-height: 1.7;
+    background-color: #F3F4F6;
+    color: #333B46;
+    line-height: 1.8;
+    font-size: 16px;
 }
 
 h1, h2, h3 {
-    color: #405C46;
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #263B53;
+    line-height: 1.4;
+}
+
+h1 {
+    letter-spacing: 0.5px;
 }
 
 h2 {
-    border-bottom: 2px solid #DCE7D9;
-    padding-bottom: 8px;
+    border-bottom: 2px solid #D6DEE7;
+    padding-bottom: 10px;
+    margin-bottom: 22px;
+}
+
+h3 {
+    color: #405B75;
 }
 
 p {
-    margin-bottom: 15px;
+    margin-bottom: 18px;
 }
 
 a {
-    transition: background-color 0.2s ease;
+    color: #456B91;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+a:hover {
+    color: #263B53;
 }
 
 header {
-    background-color: #b2bdae;
-    color: #425644;
+    background-color: #263B53;
+    color: #FFFFFF;
     text-align: center;
-    padding: 10px 10px;
+    padding: 35px 20px;
+    border-bottom: 4px solid #B69B68;
 }
 
 header h1 {
-    margin-bottom: 5px;
-    font-size: 32px;
+    color: #FFFFFF;
+    margin-bottom: 8px;
+    font-size: 34px;
 }
 
 header p {
-    color: #637563;
+    color: #DCE4EC;
+    margin-bottom: 0;
 }
 
 .navbar {
@@ -45,8 +65,8 @@ header p {
     text-align: right;
     padding: 10px 15px;
     position: fixed;
-    top: 0;
-    right: 0;
+    top: 15px;
+    right: 15px;
     z-index: 1000;
 }
 
@@ -56,18 +76,26 @@ header p {
 }
 
 .menu-button {
-    background-color: #526F59;
+    background-color: #405B75;
     color: white;
-    padding: 10px 18px;
-    border: none;
-    border-radius: 8px;
-    font-size: 16px;
+    padding: 11px 20px;
+    border: 1px solid #6F8499;
+    border-radius: 6px;
+    font-size: 15px;
     font-weight: bold;
     cursor: pointer;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .menu-button:hover {
-    background-color: #718C76;
+    background-color: #526F8B;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.menu-button:focus-visible {
+    outline: 3px solid #B69B68;
+    outline-offset: 3px;
 }
 
 .dropdown-menu {
@@ -75,27 +103,35 @@ header p {
     position: absolute;
     top: 100%;
     right: 0;
-    background-color: white;
+    background-color: #FFFFFF;
     min-width: 220px;
-    border-radius: 10px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border: 1px solid #D6DEE7;
+    border-radius: 7px;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.18);
     overflow: hidden;
     z-index: 1000;
+    margin-top: 6px;
 }
 
 .dropdown-menu a {
     display: block;
-    color: #405C46;
-    padding: 12px 16px;
+    color: #33475B;
+    padding: 12px 17px;
     text-decoration: none;
     font-weight: normal;
+    border-bottom: 1px solid #EDF0F3;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.dropdown-menu a:last-child {
+    border-bottom: none;
 }
 
 .dropdown-menu a:hover {
-    background-color: #E5EDE2;
+    background-color: #E9EEF3;
+    color: #263B53;
 }
 
-/* PC: Open menu on hover */
 @media (hover: hover) and (pointer: fine) {
     .menu-container:hover .dropdown-menu,
     .menu-container:focus-within .dropdown-menu {
@@ -104,24 +140,24 @@ header p {
 }
 
 main {
-    max-width: 1000px;
-    margin: 30px auto;
-    padding: 0 20px;
+    max-width: 1050px;
+    margin: 45px auto;
+    padding: 0 25px;
 }
 
 section {
-    background-color: white;
-    padding: 25px;
-    margin-bottom: 25px;
-    border-radius: 12px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    background-color: #FFFFFF;
+    padding: 32px;
+    margin-bottom: 30px;
+    border: 1px solid #E0E5EA;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(38, 59, 83, 0.06);
 }
-
 
 img {
     max-width: 100%;
     height: auto;
-    border-radius: 10px;
+    border-radius: 6px;
 }
 
 .inline-image {
@@ -129,8 +165,10 @@ img {
     width: 60%;
     max-width: 600px;
     height: auto;
-    margin: 25px auto;
-    border-radius: 10px;
+    margin: 30px auto;
+    border-radius: 6px;
+    border: 1px solid #E0E5EA;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
 }
 
 .image-container {
@@ -146,15 +184,20 @@ img {
     width: calc(33.333% - 14px);
     height: auto;
     object-fit: cover;
-    border-radius: 10px;
+    border-radius: 6px;
 }
 
 footer {
-    background-color: #E5EDE2;
-    color: #526653;
+    background-color: #263B53;
+    color: #E1E7ED;
     text-align: center;
-    padding: 20px;
-    margin-top: 40px;
+    padding: 25px;
+    margin-top: 50px;
+    border-top: 4px solid #B69B68;
+}
+
+footer p {
+    margin-bottom: 5px;
 }
 
 @media (max-width: 600px) {
@@ -165,12 +208,23 @@ footer {
 
 @media screen and (max-width: 768px) {
 
+    header {
+        padding: 30px 15px;
+    }
+
     header h1 {
-        font-size: 26px;
+        font-size: 27px;
     }
 
     .navbar {
+        top: 10px;
+        right: 10px;
         padding: 12px 15px;
+    }
+
+    .menu-button {
+        padding: 10px 16px;
+        font-size: 14px;
     }
 
     .dropdown-menu {
@@ -178,11 +232,17 @@ footer {
     }
 
     main {
+        margin: 30px auto;
         padding: 0 12px;
     }
 
     section {
-        padding: 18px;
+        padding: 22px;
+        margin-bottom: 22px;
+    }
+
+    .inline-image {
+        width: 85%;
     }
 
 }
